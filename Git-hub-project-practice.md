@@ -1,7 +1,5 @@
 Concept topic:
 
-
-
 ## Concept
 
 ### Summary
